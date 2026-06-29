@@ -1,0 +1,9 @@
+,name,formula,mw,inchi,inchikey,cas,smiles,source
+0,Aspirin,C9H8O4,180.1574 amu,"InChI=1S/C9H8O4/c1-6(10)13-8-5-3-2-4-7(8)9(11)12/h2-5H,1H3,(H,11,12)",BSYNRYMUTXBXSQ-UHFFFAOYSA-N,5-78-2,CC(=O)OC1=CC=CC=C1C(=O)O,https://webbook.nist.gov/cgi/cbook.cgi?Name=Aspirin+&Units=SI
+1,Caffeine,C8H10N4O2,194.1906 amu,"InChI=1S/C8H10N4O2/c1-10-4-9-6-5(10)7(13)12(3)8(14)11(6)2/h4H,1-3H3",RYYVLZVUVIJVGH-UHFFFAOYSA-N,58-8-2,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,https://webbook.nist.gov/cgi/cbook.cgi?Name=Caffeine+&Units=SI
+2,Ibuprofen,C13H18O2,206.2808 amu,"InChI=1S/C13H18O2/c1-9(2)8-11-4-6-12(7-5-11)10(3)13(14)15/h4-7,9-10H,8H2,1-3H3,(H,14,15)",HEFNNWSXXWATRW-UHFFFAOYSA-N,15687-27-1,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,https://webbook.nist.gov/cgi/cbook.cgi?Name=Ibuprofen+&Units=SI
+3,Dopamine,C8H11NO2,153.1784 amu,"InChI=1S/C8H11NO2/c9-4-3-6-1-2-7(10)8(11)5-6/h1-2,5,10-11H,3-4,9H2",VYFYYTLLBUKUHU-UHFFFAOYSA-N,51-61-6,C1=CC(=C(C=C1CCN)O)O,https://webbook.nist.gov/cgi/cbook.cgi?Name=Dopamine+&Units=SI
+4,Sertraline,C17H17Cl2N,306.230 amu,"InChI=1S/C17H17Cl2N/c1-20-17-9-7-12(13-4-2-3-5-14(13)17)11-6-8-15(18)16(19)10-11/h2-6,8,10,12,17,20H,7,9H2,1H3",VGKDLMBJGBXTGI-UHFFFAOYSA-N,79617-96-2,CNC1CCC(C2=CC=CC=C12)C3=CC(=C(C=C3)Cl)Cl,https://webbook.nist.gov/cgi/cbook.cgi?Name=Sertraline+&Units=SI
+5,Valproic acid,C8H16O2,144.2114 amu,"InChI=1S/C8H16O2/c1-3-5-7(6-4-2)8(9)10/h7H,3-6H2,1-2H3,(H,9,10)",NIJJYAXOARWZEE-UHFFFAOYSA-N,99-66-1,CCCC(CCC)C(=O)O,https://webbook.nist.gov/cgi/cbook.cgi?Name=Valproic+acid+&Units=SI
+6,Acetone,C3H6O,58.0791 amu,InChI=1S/C3H6O/c1-3(2)4/h1-2H3,CSCPPACGZOOCGX-UHFFFAOYSA-N,67-64-1,CC(=O)C,https://webbook.nist.gov/cgi/cbook.cgi?Name=Acetone+&Units=SI
+7,Ethanol,C2H6O,46.0684 amu,"InChI=1S/C2H6O/c1-2-3/h3H,2H2,1H3",LFQSCWFLJHTTHZ-UHFFFAOYSA-N,64-17-5,CCO,https://webbook.nist.gov/cgi/cbook.cgi?Name=Ethanol+&Units=SI
